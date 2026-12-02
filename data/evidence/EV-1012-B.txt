@@ -1,0 +1,1 @@
+Synthetic evidence record. Airline status record: scheduled arrival 09:00; actual arrival 11:00. Customer's claim description states 5-hour delay.

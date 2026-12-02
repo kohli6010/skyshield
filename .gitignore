@@ -1,0 +1,17 @@
+# Environment secrets
+.env
+*.env.local
+
+# Generated assessment outputs
+/output/
+
+# macOS metadata
+.DS_Store
+
+# Compiled binaries and test artifacts at repo root
+/*.exe
+/*.out
+/*.test
+/api
+/event
+/skyshield

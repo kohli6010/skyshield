@@ -1,0 +1,1 @@
+Synthetic evidence record. Airline status for inbound SS501: scheduled arrival 12:00; actual arrival 15:20.

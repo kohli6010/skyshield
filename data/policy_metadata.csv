@@ -1,0 +1,4 @@
+policy_product_id,policy_version,effective_from,effective_to,document_title,document_file
+POLICY-A,v1.0,2025-01-01,2025-07-31,"Flight protection policy, version 1.0",policy_v1.0.md
+POLICY-A,v2.0,2025-08-01,2025-12-31,"Flight protection policy, version 2.0",policy_v2.0.md
+POLICY-A,v2.1,2026-01-01,2026-06-30,"Flight protection policy, version 2.1",policy_v2.1.md

@@ -1,0 +1,1 @@
+Synthetic evidence record. Airline delay notification: Flight SS201 scheduled arrival 14:00; actual arrival 18:05 on 2025-02-03. Flight number and date match claim SS-1001.
